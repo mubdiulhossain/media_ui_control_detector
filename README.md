@@ -10,7 +10,7 @@ A YOLO training pipeline, built from scratch, for detecting streaming media cont
 
 ## Overview
 
-Applications that interact with video players usually depend on per-platform integrations or brittle UI selectors. This project takes a different approach: find the controls visually, the way a person would, and act on them.
+Applications that interact with video players usually depend on per-platform integrations or brittle UI selectors. This project takes a different approach: find the controls visually, the way a person would, and act on them. The model is **inference Live**
 
 The trained models were delivered to the company and integrated into its own application and devices, where they form one part of the larger product.
 
