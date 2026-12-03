@@ -55,6 +55,7 @@ Screenshots of video players were collected automatically and annotated with the
 ## 3. Training
 
 - Object detection with **YOLO** (Ultralytics, PyTorch), trained as specialized models. It can detect icons, buttons, and seek bar (progress bar and playhead)
+- **Detected classes (14):** play, pause, volume, fullscreen, previous, next, like, dislike, seek backward, seek forward, captions, skip ad, progress bar, playhead.
 - The model was trained from scratch with all the collected data. Split into training and validation set. Both covering all kind of states and devices, so the models generalize across layouts, themes, and surrounding UI.
 - Reproducible runs: each run is identified by a hash of the dataset snapshot and the training recipe, so any result can be traced back to its exact inputs. This allowed for a scalable training pipeline where more data and platform can be added..
 
