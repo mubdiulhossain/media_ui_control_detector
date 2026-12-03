@@ -4,8 +4,10 @@ A YOLO training pipeline, built from scratch, for detecting streaming media cont
 
 > **Note:** This is a case study of a professional project. The source code, data, trained models, and detailed results are proprietary and are not included here. This repository describes the component and how it was built. Further details can be discussed on request.
 
-![Detection preview](docs/preview.png)
-
+<p align="center">
+  <img src="assets/mid_portrait.jpeg" alt="Detection preview, portrait" height="400">
+  <img src="assets/mid_full_screen.jpeg" alt="Detection preview, full screen" height="400">
+</p>
 ---
 
 ## Overview
