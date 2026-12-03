@@ -8,7 +8,9 @@ A YOLO training pipeline, built from scratch, for detecting streaming media cont
   <img src="assets/mid_portrait.jpeg" alt="Detection preview, portrait" height="400">
   <img src="assets/mid_full_screen.jpeg" alt="Detection preview, full screen" height="400">
 </p>
----
+<p align="center">
+  <em>Example detections on mobile (left) and fullscreen (right). The model detects 14 control classes; other icons on screen are outside its scope and are intentionally left unlabeled.</em>
+</p>
 
 ## Overview
 
